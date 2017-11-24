@@ -4,6 +4,7 @@ This code gives Full Iron Armor with Protection 1, Gold Sword with Sharp 4, 5 Ga
 Enchantment ids are https://minecraft.gamepedia.com/Enchanting/ID
 
 ```php
+//not sure why I made it "dem1", but deal with it
 $enchantmentdem1 = Enchantment::getEnchantment(0);
 $enchantmentdem1->setLevel(1);
 $enchantmentdem2 = Enchantment::getEnchantment(9);
