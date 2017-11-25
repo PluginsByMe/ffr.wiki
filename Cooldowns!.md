@@ -7,7 +7,7 @@ I used this in the KitPvP plugin, and i'm sure it'll be helpful for other miniga
                $name = $sender->getName();
                   switch ($cmd->getName()) {
                      case "cmd":
-                        $cmdname = "cmd"
+                        $cmdname = "cmd";
                        if($sender instanceof Player){
                            if(is_file($dataFilezz)) {
                                 $data = yaml_parse_file($dataFilezz);
